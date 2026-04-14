@@ -238,7 +238,7 @@ export default function App() {
             ))}
           </div>
           <div style={{ position: 'relative' }}>
-            <img src="https://images.unsplash.com/photo-1547227570-26b0819eeaee?w=800&q=80" alt="Bar" style={{ width: '100%', height: 480, objectFit: 'cover', borderRadius: 28, boxShadow: '0 32px 80px rgba(0,0,0,0.15)' }} />
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1200&auto=format&fit=crop" alt="Bar" style={{ width: '100%', height: 480, objectFit: 'cover', borderRadius: 28, boxShadow: '0 32px 80px rgba(0,0,0,0.15)' }} />
             <div style={{ position: 'absolute', bottom: 24, left: 24, right: 24, background: 'rgba(255,255,255,0.95)', backdropFilter: 'blur(12px)', borderRadius: 16, padding: '16px 20px', display: 'flex', gap: 24, justifyContent: 'space-around' }}>
               {[{ val: '100+', label: 'Man hours saved/mo' }, { val: '20%', label: 'Reduction in COGS' }, { val: '₹25L', label: 'Annual savings' }].map((s, i) => (
                 <div key={i} style={{ textAlign: 'center' }}>
@@ -276,7 +276,7 @@ export default function App() {
       <section style={{ padding: '100px 48px' }}>
         <div style={{ maxWidth: 1400, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 64, alignItems: 'center' }}>
           <div style={{ position: 'relative' }}>
-            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Testimonial" style={{ width: '100%', height: 520, objectFit: 'cover', borderRadius: 28 }} />
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop" alt="Testimonial" style={{ width: '100%', height: 520, objectFit: 'cover', borderRadius: 28 }} />
             <div style={{ position: 'absolute', top: 24, left: 24, background: 'white', borderRadius: 16, padding: '16px 20px', boxShadow: '0 8px 32px rgba(0,0,0,0.12)' }}>
               <p style={{ fontSize: 28, fontWeight: 800, color: '#1e3a8a' }}>MEZCALITA</p>
               <p style={{ fontSize: 12, color: '#64748b' }}>Cantina y Tequila Bar</p>
